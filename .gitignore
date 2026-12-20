@@ -1,0 +1,16 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+
+# Build temp
+.build/
+
+# Local test artifacts
+.playwright-mcp/
+admin-e2e.cjs
+
+# Optional local outputs (lze generovat znovu)
+# dist/
+# vtz-servis-web.zip

@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kontrolní seznam VTZ ke stažení | VTZ SERVIS</title>
+  <meta name="description" content="Přehledný kontrolní seznam vyhrazených technických zařízení: dokumentace, tlaková, plynová, elektrická a zdvihací zařízení. Vytiskněte a projděte bod po bodu.">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#14181c">
+  <link rel="canonical" href="https://vtz-servis.netlify.app/checklist.html">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/site.css">
+  <style>
+    .chk { display: grid; gap: 10px; margin: 0; padding: 0; list-style: none; }
+    .chk li { display: grid; grid-template-columns: 16px minmax(0, 1fr); gap: 12px; align-items: start; font-size: 13px; line-height: 1.55; color: var(--ink-2); }
+    .chk li::before { content: ""; width: 15px; height: 15px; margin-top: 2px; border: 1.5px solid var(--line-2); background: #fff; }
+    .chk-note { font-size: 11.5px; line-height: 1.6; color: var(--muted); }
+    @media print {
+      @page { margin: 16mm 14mm; }
+      body { background: #fff !important; }
+      .no-print { display: none !important; }
+      .wrap { max-width: none !important; padding: 0 !important; }
+      .panel, .chk-card { break-inside: avoid; page-break-inside: avoid; }
+      a { text-decoration: none; color: inherit; }
+      .chk li { font-size: 11.5pt; }
+      .chk li::before { border-color: #555; }
+      h1 { font-size: 24pt; }
+      h2 { font-size: 14pt; }
+    }
+  </style>
+</head>
+<body class="bg-[var(--paper)] text-[var(--ink)]">
+
+  <header class="no-print border-b border-[var(--line)]">
+    <div class="wrap flex h-[70px] items-center justify-between gap-6">
+      <a href="/" class="flex items-center gap-3" aria-label="VTZ SERVIS — úvod">
+        <span class="logo-mark" aria-hidden="true"><span>VTZ</span></span>
+        <span class="block leading-none">
+          <span class="block font-display text-[16px] font-semibold tracking-[-0.01em]">VTZ SERVIS</span>
+          <span class="mt-1.5 block font-mono text-[9px] font-medium uppercase leading-none tracking-[0.11em] text-[var(--muted)]">odborná správa VTZ</span>
+        </span>
+      </a>
+      <div class="flex items-center gap-2">
+        <button type="button" id="print-btn" class="btn btn-accent">
+          Vytisknout
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="square" aria-hidden="true"><path d="M7 9V3h10v6"/><path d="M7 17H4V9h16v8h-3"/><path d="M7 13h10v8H7z"/></svg>
+        </button>
+        <a href="/" class="btn btn-ghost hidden sm:inline-flex">Zpět na web</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap py-12 sm:py-16">
+
+    <div class="max-w-3xl">
+      <p class="mono-label">Ke stažení · kontrolní seznam</p>
+      <h1 class="h1 mt-4">Projděte si objekt dřív, než přijde kontrola</h1>
+      <p class="lead mt-5">
+        Patnáct minut s&nbsp;tímto seznamem ukáže, kde máte mezery. Nemusíte nic posílat ani nikam volat — je to pro vás.
+        Vytiskněte, projděte bod po bodu a&nbsp;zaškrtněte, co máte doložené.
+      </p>
+    </div>
+
+    <div class="mt-10 grid gap-6 lg:grid-cols-2">
+
+      <section class="panel p-6 sm:p-7">
+        <div class="flex items-baseline justify-between gap-4 border-b border-[var(--line)] pb-3">
+          <h2 class="h3">01 · Dokumentace objektu</h2>
+          <span class="font-mono text-[10px] text-[var(--muted)]">společné</span>
+        </div>
+        <ul class="chk mt-4">
+          <li>Pasporty všech vyhrazených technických zařízení</li>
+          <li>Platné revizní zprávy (datum, rozsah, revizní technik)</li>
+          <li>Provozní deníky a&nbsp;záznamy o&nbsp;obsluze</li>
+          <li>Provozní řády (kotelna, plynová zařízení, výtah)</li>
+          <li>Doklady o&nbsp;školení obsluhy a&nbsp;jejich platnost</li>
+          <li>Smlouvy o&nbsp;servisu a&nbsp;záznamy o&nbsp;provedených zásazích</li>
+          <li>Přehled změn a&nbsp;rekonstrukcí rozvodů</li>
+        </ul>
+        <p class="chk-note mt-4">Když některý bod chybí, není to důvod k&nbsp;panice — je to seznam toho, co doplnit.</p>
+      </section>
+
+      <section class="panel p-6 sm:p-7">
+        <div class="flex items-baseline justify-between gap-4 border-b border-[var(--line)] pb-3">
+          <h2 class="h3">02 · Tlaková zařízení</h2>
+          <span class="font-mono text-[10px] text-[var(--muted)]">192/2022</span>
+        </div>
+        <ul class="chk mt-4">
+          <li>Každé zařízení má vlastní kartu s&nbsp;výrobním číslem</li>
+          <li>Revize a&nbsp;zkoušky jsou v&nbsp;platnosti</li>
+          <li>Pojistné ventily a&nbsp;manometry jsou funkční a&nbsp;označené</li>
+          <li>Provozní deník je veden průběžně</li>
+          <li>Obsluha má platné osvědčení</li>
+          <li>Dokumentace odpovídá skutečnému stavu</li>
+        </ul>
+      </section>
+
+      <section class="panel p-6 sm:p-7">
+        <div class="flex items-baseline justify-between gap-4 border-b border-[var(--line)] pb-3">
+          <h2 class="h3">03 · Plynová zařízení</h2>
+          <span class="font-mono text-[10px] text-[var(--muted)]">191/2022</span>
+        </div>
+        <ul class="chk mt-4">
+          <li>Revize rozvodů a&nbsp;spotřebičů jsou platné</li>
+          <li>Odvod spalin a&nbsp;přívod vzduchu vyhovují</li>
+          <li>Hlavní uzávěr je označený a&nbsp;přístupný</li>
+          <li>Spotřebiče odpovídají dokumentaci</li>
+          <li>Kontroly těsnosti jsou zaznamenané</li>
+          <li>Obsluha je proškolená</li>
+        </ul>
+      </section>
+
+      <section class="panel p-6 sm:p-7">
+        <div class="flex items-baseline justify-between gap-4 border-b border-[var(--line)] pb-3">
+          <h2 class="h3">04 · Elektrická zařízení</h2>
+          <span class="font-mono text-[10px] text-[var(--muted)]">190/2022</span>
+        </div>
+        <ul class="chk mt-4">
+          <li>Revize společných rozvodů jsou platné</li>
+          <li>Rozváděče jsou označené a&nbsp;uzamčené</li>
+          <li>Hromosvod má platnou revizi</li>
+          <li>Změny rozvodů jsou doložené</li>
+          <li>Kryty a&nbsp;dveře rozváděčů jsou nepoškozené</li>
+          <li>Přenosné nářadí má platné revize</li>
+        </ul>
+      </section>
+
+      <section class="panel p-6 sm:p-7 lg:col-span-2">
+        <div class="flex items-baseline justify-between gap-4 border-b border-[var(--line)] pb-3">
+          <h2 class="h3">05 · Zdvihací zařízení</h2>
+          <span class="font-mono text-[10px] text-[var(--muted)]">193/2022</span>
+        </div>
+        <div class="mt-4 grid gap-x-10 gap-y-0 sm:grid-cols-2">
+          <ul class="chk">
+            <li>Odborné prohlídky a&nbsp;zkoušky jsou v&nbsp;platnosti</li>
+            <li>Servisní smlouva pokrývá všechna zařízení</li>
+            <li>Kniha zařízení je vedena</li>
+          </ul>
+          <ul class="chk">
+            <li>Obsluha a&nbsp;vazači mají platné oprávnění</li>
+            <li>Bezpečnostní a&nbsp;nouzové prvky jsou funkční</li>
+            <li>Záznamy o&nbsp;zásazích odpovídají skutečnosti</li>
+          </ul>
+        </div>
+      </section>
+    </div>
+
+    <div class="mt-10 grid gap-6 lg:grid-cols-[1.15fr_0.85fr]">
+      <section class="border border-[var(--line)] bg-white p-6 sm:p-7">
+        <p class="mono-label">Když je něco červené</p>
+        <ol class="mt-4 grid gap-4 text-[13px] leading-relaxed text-[var(--ink-2)]">
+          <li class="flex gap-3"><span class="font-mono text-[11px] text-[var(--accent)]">01</span><span><strong class="font-semibold text-[var(--ink)]">Nejdřív doložte, co existuje.</strong> Revizní zprávy a&nbsp;deníky se často najdou u&nbsp;bývalého správce nebo v&nbsp;archivu.</span></li>
+          <li class="flex gap-3"><span class="font-mono text-[11px] text-[var(--accent)]">02</span><span><strong class="font-semibold text-[var(--ink)]">Sepište, co chybí.</strong> Jeden seznam pro celý objekt je lepší než pět dílčích.</span></li>
+          <li class="flex gap-3"><span class="font-mono text-[11px] text-[var(--accent)]">03</span><span><strong class="font-semibold text-[var(--ink)]">Naplánujte termíny.</strong> Chybějící revize zadejte reviznímu technikovi s&nbsp;konkrétním datem.</span></li>
+          <li class="flex gap-3"><span class="font-mono text-[11px] text-[var(--accent)]">04</span><span><strong class="font-semibold text-[var(--ink)]">Nastavte hlídání.</strong> Kalendář termínů je to, co většině objektů chybí nejvíc.</span></li>
+        </ol>
+      </section>
+
+      <section class="border border-[var(--line)] bg-[var(--paper-2)] p-6 sm:p-7">
+        <p class="mono-label">Potřebujete s&nbsp;tím pomoct?</p>
+        <p class="mt-3 text-[13px] leading-relaxed text-[var(--ink-2)]">
+          Projdeme objekt s&nbsp;vámi, doplníme dokumentaci a&nbsp;nastavíme termíny. První konzultace je bez poplatku.
+        </p>
+        <div class="mt-5 flex flex-col gap-2.5">
+          <a href="/#poptavka" class="btn btn-accent btn-block">Nezávazná poptávka</a>
+          <a href="tel:+420774726995" class="btn btn-ghost btn-block">+420 774 726 995</a>
+        </div>
+        <p class="mt-4 text-[11.5px] leading-relaxed text-[var(--muted)]">
+          Nebo napište na <a href="mailto:vztservis@seznam.cz" class="font-medium text-[var(--ink)] underline decoration-[var(--line-2)] underline-offset-2">vztservis@seznam.cz</a>.
+        </p>
+      </section>
+    </div>
+
+    <p class="chk-note mt-8 max-w-3xl">
+      Seznam je orientační pomůcka, nenahrazuje odborné posouzení ani platnou legislativu. Rozsah povinností se řídí druhem,
+      kategorií a&nbsp;provozními podmínkami konkrétního zařízení (zákon č.&nbsp;250/2021&nbsp;Sb. a&nbsp;související vyhlášky).
+    </p>
+  </main>
+
+  <footer class="border-t border-[var(--line)] py-6">
+    <div class="wrap flex flex-col gap-2 text-[11px] text-[var(--muted)] sm:flex-row sm:items-center sm:justify-between">
+      <p>© <span id="year">2026</span> VTZ SERVIS · Medový klid holding s.r.o., IČO 245 06 478</p>
+      <p>Odborná správa vyhrazených technických zařízení</p>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = String(new Date().getFullYear());
+    document.getElementById('print-btn').addEventListener('click', function () { window.print(); });
+  </script>
+</body>
+</html>

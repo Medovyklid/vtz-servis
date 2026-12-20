@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Administrace | VTZ SERVIS</title>
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#14181c">
+
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+
+  <link rel="preload" href="assets/fonts/inter-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/inter-400-latin-ext.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/source-serif-4-600-latin.woff2" as="font" type="font/woff2" crossorigin>
+
+  <link rel="stylesheet" href="assets/css/site.css">
+  <link rel="stylesheet" href="assets/css/admin.css">
+</head>
+<body class="admin" id="top">
+
+  <!-- ======================= PŘIHLÁŠENÍ ======================= -->
+  <div id="lock" class="lock" role="main"></div>
+
+  <!-- ======================= ADMINISTRACE ======================= -->
+  <div id="app" style="display:none">
+
+    <header class="abar">
+      <div class="abar-in">
+        <div style="display:flex;align-items:center;gap:11px">
+          <span class="logo-mark" aria-hidden="true"><span>VTZ</span></span>
+          <div>
+            <p style="font-family:var(--display,Georgia,serif);font-size:15px;font-weight:600;letter-spacing:-.01em;line-height:1.1">VTZ SERVIS</p>
+            <p class="mono-xs" style="margin-top:3px">administrace</p>
+          </div>
+        </div>
+        <div class="abtn-row">
+          <button type="button" class="abtn abtn-sm abtn-ghost" data-act="quick-search" title="Rychlé vyhledávání (Ctrl+K nebo /)">Hledat</button>
+          <a href="index.html" class="abtn abtn-sm abtn-ghost" title="Zpět na veřejný web">Zpět na web</a>
+          <button type="button" class="abtn abtn-sm" data-act="lock" title="Odhlásit se z administrace">Odhlásit</button>
+        </div>
+      </div>
+    </header>
+
+    <div class="ashell">
+      <nav id="nav" class="anav" aria-label="Administrace"></nav>
+      <main id="view" class="amain" role="main"></main>
+    </div>
+
+  </div>
+
+  <!-- ======================= MODÁL ======================= -->
+  <dialog id="modal" class="modal" aria-label="Dialog"></dialog>
+
+  <!-- ======================= TISK FAKTURY ======================= -->
+  <div id="print-area" aria-hidden="true"></div>
+
+  <!-- ======================= OZNÁMENÍ ======================= -->
+  <div id="toast" role="status" aria-live="polite"></div>
+
+  <!-- ======================= SKRYTÝ FORMULÁŘ PRO EXPORT ======================= -->
+  <div id="download-root" hidden></div>
+
+  <noscript>
+    <p style="padding:24px;font-family:sans-serif">Administrace vyžaduje JavaScript. Prosím povolte jej v nastavení prohlížeče.</p>
+  </noscript>
+
+  <script src="assets/js/vendor/qrcode.js"></script>
+  <script src="assets/js/admin.js"></script>
+  <script src="assets/js/admin-forms.js"></script>
+  <script src="assets/js/admin-views.js"></script>
+  <script src="assets/js/admin-search.js"></script>
+</body>
+</html>

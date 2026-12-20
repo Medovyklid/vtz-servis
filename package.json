@@ -1,0 +1,11 @@
+{
+  "name": "vtz-servis-web",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Web VTZ SERVIS — statický build (HTML + lokální Tailwind CSS + lokální fonty) s administrací v prohlížeči.",
+  "scripts": {
+    "build": "node build.cjs",
+    "watch": "node build.cjs --watch",
+    "serve": "node serve.cjs"
+  }
+}

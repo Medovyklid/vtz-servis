@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="VTZ SERVIS">
+  <rect width="64" height="64" fill="#14181c"/>
+  <rect x="5" y="5" width="54" height="54" fill="none" stroke="#ffffff" stroke-opacity="0.26" stroke-width="1.5"/>
+  <path d="M16 19l16 27 16-27" fill="none" stroke="#ffffff" stroke-width="6" stroke-linecap="square"/>
+  <rect x="43" y="11" width="9" height="9" fill="#b93c0b"/>
+</svg>

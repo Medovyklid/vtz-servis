@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Stránka nenalezena (404) | VTZ SERVIS</title>
+  <meta name="description" content="Požadovaná stránka neexistuje. Vraťte se na úvod nebo si projděte rozsah vyhrazených technických zařízení.">
+  <meta name="robots" content="noindex, follow">
+  <meta name="theme-color" content="#14181c">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/css/site.css">
+</head>
+<body class="flex min-h-screen flex-col bg-[var(--paper)]">
+
+  <header class="border-b border-[var(--line)] bg-[var(--paper)]">
+    <div class="wrap flex h-[70px] items-center justify-between gap-6 md:h-[78px]">
+      <a href="/" class="flex items-center gap-3" aria-label="VTZ SERVIS — úvod">
+        <span class="logo-mark" aria-hidden="true"><span>VTZ</span></span>
+        <span class="block leading-none">
+          <span class="block font-display text-[16px] font-semibold tracking-[-0.01em] text-[var(--ink)] md:text-[17px]">VTZ SERVIS</span>
+          <span class="mt-1.5 block font-mono text-[9px] font-medium uppercase leading-none tracking-[0.11em] text-[var(--muted)]">odborná správa VTZ</span>
+        </span>
+      </a>
+      <a href="/" class="btn btn-ghost">Zpět na úvod
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="square" aria-hidden="true"><path d="M4 12h15"/><path d="m13 6 6 6-6 6"/></svg>
+      </a>
+    </div>
+  </header>
+
+  <main class="wrap flex flex-1 items-center py-20">
+    <div class="grid w-full gap-12 lg:grid-cols-[0.9fr_1.1fr] lg:items-center">
+
+      <div>
+        <p class="mono-label">Chyba 404</p>
+        <p class="mt-4 font-display text-[clamp(4.5rem,12vw,8rem)] font-semibold leading-[0.85] tracking-[-0.04em] text-[var(--ink)]">404</p>
+        <h1 class="h2 mt-6">Tahle stránka tu není</h1>
+        <p class="lead mt-4">
+          Možná je adresa přepsaná, nebo stránka vznikla jen na chvíli. Zkuste to z&nbsp;úvodu — rozcestník je krátký.
+        </p>
+        <div class="mt-8 flex flex-col gap-3 sm:flex-row">
+          <a href="/" class="btn btn-accent">Na úvodní stránku
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="square" aria-hidden="true"><path d="M4 12h15"/><path d="m13 6 6 6-6 6"/></svg>
+          </a>
+          <a href="/#poptavka" class="btn btn-ghost">Nezávazná poptávka</a>
+        </div>
+      </div>
+
+      <div class="panel p-6 sm:p-8">
+        <p class="mono-label">Kam dál</p>
+        <div class="mt-4">
+          <a href="/#legislativa" class="flex items-center justify-between gap-4 border-t border-[var(--line)] py-3.5 text-[13.5px] font-medium text-[var(--ink)] transition hover:text-[var(--accent)]">
+            Legislativa 250/2021 Sb.
+            <span class="font-mono text-[10px] text-[var(--muted)]">01</span>
+          </a>
+          <a href="/#sluzby" class="flex items-center justify-between gap-4 border-t border-[var(--line)] py-3.5 text-[13.5px] font-medium text-[var(--ink)] transition hover:text-[var(--accent)]">
+            Naše služby
+            <span class="font-mono text-[10px] text-[var(--muted)]">02</span>
+          </a>
+          <a href="/#rozsah" class="flex items-center justify-between gap-4 border-t border-[var(--line)] py-3.5 text-[13.5px] font-medium text-[var(--ink)] transition hover:text-[var(--accent)]">
+            Rozsah VTZ
+            <span class="font-mono text-[10px] text-[var(--muted)]">03</span>
+          </a>
+          <a href="/#pro-koho" class="flex items-center justify-between gap-4 border-t border-[var(--line)] py-3.5 text-[13.5px] font-medium text-[var(--ink)] transition hover:text-[var(--accent)]">
+            Pro koho to děláme
+            <span class="font-mono text-[10px] text-[var(--muted)]">04</span>
+          </a>
+          <a href="/#kontrola" class="flex items-center justify-between gap-4 border-y border-[var(--line)] py-3.5 text-[13.5px] font-medium text-[var(--ink)] transition hover:text-[var(--accent)]">
+            Orientační kontrola
+            <span class="font-mono text-[10px] text-[var(--muted)]">06</span>
+          </a>
+        </div>
+        <p class="mt-5 text-[11.5px] leading-relaxed text-[var(--muted)]">
+          Pokud jste sem došli z&nbsp;odkazu, který měl fungovat, dejte nám vědět na
+          <a href="mailto:vztservis@seznam.cz" class="font-medium text-[var(--ink)] underline decoration-[var(--line-2)] underline-offset-[3px] transition hover:text-[var(--accent)]">vztservis@seznam.cz</a>.
+        </p>
+      </div>
+
+    </div>
+  </main>
+
+  <footer class="border-t border-[var(--line)] py-6">
+    <div class="wrap flex flex-col gap-2 text-[11px] text-[var(--muted)] sm:flex-row sm:items-center sm:justify-between">
+      <p>© <span id="year">2026</span> VTZ SERVIS · Medový klid holding s.r.o.</p>
+      <p>Odborná správa vyhrazených technických zařízení · zákon 250/2021 Sb.</p>
+    </div>
+  </footer>
+
+  <script>document.getElementById('year').textContent = String(new Date().getFullYear());</script>
+</body>
+</html>
